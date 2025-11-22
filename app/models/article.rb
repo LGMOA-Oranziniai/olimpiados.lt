@@ -26,12 +26,33 @@ class Article < ApplicationRecord
     Article.where(visible: true)
   end
 
+  #== Footer ==
   def self.footer_title
     "Footer"
   end
 
   def self.footer_article
     Article.find_by(title: Article.footer_title)
+  end
+
+  #== About Us ==
+  # TODO: Set correct title
+  def self.about_us_title
+    "Footer"
+  end
+
+  def self.about_us_article
+    Article.find_by(title: Article.about_us_title)
+  end
+
+  #== Contacts ==
+  # TODO: Set correct title
+  def self.contacts_title
+    "Footer"
+  end
+
+  def self.contacts_article
+    Article.find_by(title: Article.contacts_title)
   end
 
   protected
